@@ -1,0 +1,30 @@
+{
+  "Marshall|1960A": {
+    "width_mm": 760,
+    "depth_mm": 300,
+    "height_mm": 830,
+    "weight_kg": null,
+    "notes": "Source: Web search (multiple sources)"
+  },
+  "Marshall|1936": {
+    "width_mm": 600,
+    "depth_mm": 310,
+    "height_mm": 750,
+    "weight_kg": null,
+    "notes": "Source: Web search (multiple sources)"
+  },
+  "Marshall|1960 AHW": {
+    "width_mm": 736.6,
+    "depth_mm": 355.6,
+    "height_mm": 736.6,
+    "weight_kg": null,
+    "notes": "Source: Sweetwater 1960AHW specs (inches converted)"
+  },
+  "Marshall|1960 AX": {
+    "width_mm": 754.4,
+    "depth_mm": 363.2,
+    "height_mm": 759.5,
+    "weight_kg": null,
+    "notes": "Source: Sweetwater 1960AX specs (inches converted)"
+  }
+}
